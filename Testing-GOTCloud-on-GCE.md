@@ -14,8 +14,8 @@ The initial goal is to run the umich sequencing workshop data (alignment and var
 ## Single VM GOTCloud:
 Fire up an instance and follow the instructions for installation and alignment.
 
-Instance choice:
-Raw data from seqshop is 2.8 Gb. Don't need anything too beefy to test this out.
-
+Notes:
+  * Selected the smallest instance in terms of CPU and RAM.
+  * Could not point `gcloud` to my existing ssh keys. Had to copy them into the defaults it looks for.
 
 
