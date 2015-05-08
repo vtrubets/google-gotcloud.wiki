@@ -18,7 +18,7 @@ Install an older ansible (pip):
 
     $ pip install ansible==1.7.2  
 
-install elasticluster (from github):
+Install elasticluster (from github):
 
     $ cd elasticluster
     $ git clone https://github.com/mbookman/elasticluster.git src
@@ -26,6 +26,8 @@ install elasticluster (from github):
     $ python setup.py install
     $ pip uninstall --yes google-api-python-client
     $ pip install google-api-python-client
+
+Modify the [minimal template](config/minimal_template). Set `gce_project_id`, `gce_client_id`, `gce_client_secret`, and `image_id` values. The `gce_client_id` and `gce_client_secret` are set through the credentials tab in the Google Developer console. I have not uploaded the full config as it contains sensitive information.
 
 
 ## Notes:
