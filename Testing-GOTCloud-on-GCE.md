@@ -16,6 +16,16 @@ Fire up an instance and follow the instructions for installation and alignment.
 
 Notes:
   * Selected the smallest instance in terms of CPU and RAM.
+  * Used an Ubuntu 14.04 Trusty image.
   * Could not point `gcloud` to my existing ssh keys. Had to copy them into the defaults it looks for.
+  * GotCloud dependencies were a pain. Had to install:
+    - make
+    - cmake
+    - default-jre (java)
+    - gcc
+    - g++
+    - libncurses5 libncurses5-dev (samtools dep)
+    - zlib1g-dev (perl compression library)
+
 
 
