@@ -29,6 +29,6 @@ Notes:
 
 
 # Success!
-I am able to align and call variants using GOTCloud on a single machine using Google Compute Engine.
+I am able to align and call variants using GOTCloud on a single machine using Google Compute Engine. I didn't check the results, but everything ran smoothly.
 
 
