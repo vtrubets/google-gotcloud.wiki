@@ -1,4 +1,4 @@
-# Testing a single machine GOTCloud implementation:
+# Single machine GOTCloud implementation:
 
 Setup very simple so far:
 downloaded `gcloud compute` tool
@@ -27,5 +27,8 @@ Notes:
     - libncurses5 libncurses5-dev (samtools dep)
     - zlib1g-dev (perl compression library)
 
+
+# Success!
+I am able to align and call variants using GOTCloud on a single machine using Google Compute Engine.
 
 
