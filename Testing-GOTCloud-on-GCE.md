@@ -8,7 +8,7 @@ set Hyun's gotGoogleCloud as my default project
 The initial goal is to run the umich sequencing workshop data (alignment and variant calling) on a single VM.
 
 ### Seq Shop instructions and data:
-  - [setting up and aligntment](http://genome.sph.umich.edu)/wiki/SeqShop:_Sequence_Mapping_and_Assembly_Practical,_May_2015
+  - [setting up and aligntment](http://genome.sph.umich.edu/wiki/SeqShop:_Sequence_Mapping_and_Assembly_Practical,_May_2015)
   - [variant calling](http://genome.sph.umich.edu/wiki/SeqShop:_Variant_Calling_and_Filtering_for_SNPs_Practical,_May_2015)
 
 ## Single VM GOTCloud:
