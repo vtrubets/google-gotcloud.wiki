@@ -1,4 +1,4 @@
-# Single machine GOTCloud implementation:
+# Single machine GotCloud implementation:
 
 Setup very simple so far:
 downloaded `gcloud compute` tool
