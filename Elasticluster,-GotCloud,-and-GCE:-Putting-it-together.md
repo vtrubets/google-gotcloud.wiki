@@ -1,0 +1,37 @@
+Now we want to spin up a group of machines configured by elasticluster on GCE. The machines should be images with GotCloud already installed. We will think about how to store large raw, intermediate, and output data later.
+
+We will exercise the setup with the 2014 seqshop data. This matches the [GotCloud AWS tutorial](http://genome.sph.umich.edu/wiki/GotCloud:_Amazon_Demo) found on the wiki.
+
+## Goals:
+  * create a GotCloud machine image
+  * configure a 6 node cluster with these images
+
+## Workflow
+
+We will be creating a machine image from a Persistent Disk. This will be the base used to build the gateway and compute nodes.
+
+Launch a new instance on the Compute Engine. Instance details:
+
+    Name: elasticluster-gotcloud
+    Machine type: n1-standard-1 (1 vCPU, 3.8 GB memory)
+    Zone: us-central1-a
+    Base image: Ubuntu-1404-trusty-v20150316Canonical, Ubuntu, 14.04 LTS, amd64 trusty image built on 2015-03-16
+
+Add SSH keys to instance using the Developers Console. Click on the running image, scroll down to SSH keys section and paste in your public key. This key must match the key that you configured your `gcloud` client with. (I had issues with this earlier. I had had to copy my public key into the default place that `gcloud` expects) 
+
+Connect to instance.
+
+    gcloud compute ssh elasticluster-gotcloud
+
+Install GotCloud:
+
+
+Create
+
+
+
+
+
+
+## Notes:
+  * make sure the AMI is up to date
