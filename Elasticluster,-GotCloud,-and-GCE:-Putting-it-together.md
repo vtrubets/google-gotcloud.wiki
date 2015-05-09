@@ -25,7 +25,7 @@ Connect to instance.
 
 Install GotCloud:
 
-The bootstrap script provides all of the steps [here](/scripts/gotcloud_bootstrap_script.sh). Note that this script is more a set of notes than a true bootstrap script.
+The bootstrap script provides all of the steps [here](gotcloud_bootstrap_script.sh). Note that this script is more a set of notes than a true bootstrap script.
 
 Test the GotCloud installation:
 
@@ -47,7 +47,7 @@ Check that the new image exists
 
    $ gcloud compute images list
 
-And its there.
+Aaaaaaaand its there.
 
 
 
@@ -60,4 +60,3 @@ Create
 
 
 ## Notes:
-  * make sure the AMI is up to date
