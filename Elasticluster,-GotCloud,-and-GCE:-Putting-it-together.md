@@ -6,7 +6,7 @@ We will exercise the setup with the 2014 seqshop data. This matches the [GotClou
   * create a GotCloud machine image
   * configure a 6 node cluster with these images
 
-## Workflow
+## Create a GotCloud machine image
 
 We will be creating a machine image from a Persistent Disk. This will be the base used to build the gateway and compute nodes.
 
@@ -24,6 +24,32 @@ Connect to instance.
     gcloud compute ssh elasticluster-gotcloud
 
 Install GotCloud:
+
+The bootstrap script provides all of the steps [here](/scripts/gotcloud_bootstrap_script.sh). Note that this script is more a set of notes than a true bootstrap script.
+
+Test the GotCloud installation:
+
+    mkdir gotcloud_test
+    gotcloud align --test ./gotcloud_test
+    gotcloud snpcall --test ./gotcloud_test
+
+Both of these pass.
+
+Next we terminate the instance while keeping the Persistent Disk:
+
+    $ gcloud compute instances delete elasticluster-gotcloud --keep-disks boot
+
+Make a machine image from the Persistent Disk:
+
+    $ gcloud compute images create elasticluster-gotcloud-node --source-disk elasticluster-gotcloud --source-disk-zone us-central1-a
+
+Check that the new image exists
+
+   $ gcloud compute images list
+
+And its there.
+
+
 
 
 Create
