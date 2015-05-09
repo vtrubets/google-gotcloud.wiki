@@ -25,7 +25,7 @@ Connect to instance.
 
 Install GotCloud:
 
-The bootstrap script provides all of the steps [here](gotcloud_bootstrap_script.sh). Note that this script is more a set of notes than a true bootstrap script.
+The bootstrap script provides all of the steps [here](https://github.com/vtrubets/google-gotcloud/blob/master/scripts/gotcloud_bootstrap_script.sh). Note that this script is more a set of notes than a true bootstrap script.
 
 Test the GotCloud installation:
 
