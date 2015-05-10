@@ -78,14 +78,47 @@ Pull down the example data:
 
 Run the alignment found in [scripts/gotcloud_bootstrap_script.sh](https://github.com/vtrubets/google-gotcloud/blob/master/scripts/gotcloud_bootstrap_script.sh).
 
+The command for launching alignment jobs across the cluster:
+
+$ ${GC}/gotcloud align                       \
+    --conf ${SS}/gotcloud.conf               \
+    --numjobs 4                              \
+    --batchtype sge                          \
+    --base_prefix ${SS}                      \
+    --outdir ${OUT}
+
 ----------
 ### Problem:
     Can't locate LWP/UserAgent.pm in @INC (you may need to install the LWP::UserAgent module) (@INC contains: /etc/perl /usr/local/lib/perl/5.18.2 /usr/local/share/perl/5.18.2 /usr/lib/perl5 /usr/share/perl5 /usr/lib/perl/5.18 /usr/share/perl/5.18 /usr/local/lib/site_perl .) at /home/vasya/gotcloud/scripts/gcphonehome.pl line 21.
     BEGIN failed--compilation aborted at /home/vasya/gotcloud/scripts/gcphonehome.pl line 21.
-File sizes of 32 FASTQ input files referenced in '/home/trubetsk/seqshop/example/fastq.list' = 0.05 GB
+
+### Solution:
+install libwww-perl:
+
+    perl -MCPAN -e 'install Bundle::LWP'
+
+We should make sure this is included in the machine image from the start.
+----------
+### Problem:
+    ###### 1 commands failed ######
+    Processing finished in 180 secs WITH ERRORS.  Check the logs:
+        /home/trubetsk/seqshop/output/Makefiles/alignAll.Makefile.err
+        /home/trubetsk/seqshop/output/Makefiles/alignAll.Makefile.log
+
+Checking the log:
+    Batch job '18' completed without setting /home/trubetsk/seqshop/output/Makefiles/jobfiles/GCb_12017~autorm.sh.ok or /home/trubetsk/seqshop/output/Makefiles/jobfiles/GCb_12017~autorm.sh.err - something is wrong
+    make: *** [HG00553] Error 99
+    make: *** Waiting for unfinished jobs....
+    Batch job '17' completed without setting /home/trubetsk/seqshop/output/Makefiles/jobfiles/GCb_12015~autorm.sh.ok or /home/trubetsk/seqshop/output/Makefiles/jobfiles/GCb_12015~autorm.sh.err - something is wrong
+    make: *** [HG00551] Error 99
+    Batch job '20' completed without setting /home/trubetsk/seqshop/output/Makefiles/jobfiles/GCb_12020~autorm.sh.ok or /home/trubetsk/seqshop/output/Makefiles/jobfiles/GCb_12020~autorm.sh.err - something is wrong
+    make: *** [HG00641] Error 99
+    Batch job '19' completed without setting /home/trubetsk/seqshop/output/Makefiles/jobfiles/GCb_12019~autorm.sh.ok or /home/trubetsk/seqshop/output/Makefiles/jobfiles/GCb_12019~autorm.sh.err - something is wrong
+    make: *** [HG00640] Error 99
 
 ### Solution:
 ----------
+
 
 ## Notes:
   * We really need to figure out how the storage across the cluster is working. Is a drive mounted to each node?
