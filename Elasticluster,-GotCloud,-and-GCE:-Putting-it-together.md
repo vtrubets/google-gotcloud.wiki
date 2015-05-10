@@ -106,6 +106,7 @@ We should make sure this is included in the machine image from the start.
         /home/trubetsk/seqshop/output/Makefiles/alignAll.Makefile.log
 
 Checking the log:
+
     Batch job '18' completed without setting /home/trubetsk/seqshop/output/Makefiles/jobfiles/GCb_12017~autorm.sh.ok or /home/trubetsk/seqshop/output/Makefiles/jobfiles/GCb_12017~autorm.sh.err - something is wrong
     make: *** [HG00553] Error 99
     make: *** Waiting for unfinished jobs....
