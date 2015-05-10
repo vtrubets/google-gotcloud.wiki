@@ -58,20 +58,23 @@ Start your GotCloud cluster:
     elasticluster start -v gce-gotcloud
 
 -------------
-### Problem:
+### Problem:  
 Elasticluster cannot find custom images. Appears to be improper API use.
 
-### Solution:
-modified elasticluster code to use relative paths when requesting image information.
+### Solution:  
+Modified elasticluster code to use relative paths when requesting image information.
 -------------
 
-Launch The 3 node cluster.
+Pull down the example data:
 
-   
-
-Pull down the example data.
+    $ mkdir -p ~/seqshop
+    $ cd ~/seqshop
+    $ wget http://www.sph.umich.edu/csg/mktrost/seqshopExampleDec2014.tar.gz
+    $ tar xvf seqshopExampleDec2014.tar.gz
 
 Change the GotCloud configuration to run in cluster mode.
+
+    $
 
 ## Notes:
   * We really need to figure out how the storage across the cluster is working. Is a drive mounted to each node?
