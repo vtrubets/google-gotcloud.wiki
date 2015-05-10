@@ -4,7 +4,7 @@ We will exercise the setup with the 2014 seqshop data. This matches the [GotClou
 
 ## Goals:
   * create a GotCloud machine image
-  * configure a 6 node cluster with these images
+  * configure a 2 node cluster with these images
 
 ## Create a GotCloud machine image
 
@@ -47,16 +47,17 @@ Check that the new image exists
 
    $ gcloud compute images list
 
-Aaaaaaaand its there.
+Excellent, it should appear right at the top of the list.
 
+## Configure a Cluster of `elasticluster-gotcloud-nodes`
 
+I am using the same template I created for testing elasticluster, except spinning up machines with the image we just created. The file is not uploaded to github because it contains some sensitive information.
 
+Launch The 3 node cluster.
 
-Create
+Pull down the example data.
 
-
-
-
-
+Change the GotCloud configuration to run in cluster mode.
 
 ## Notes:
+  * We really need to figure out how the storage across the cluster is working. Is a drive mounted to each node?
