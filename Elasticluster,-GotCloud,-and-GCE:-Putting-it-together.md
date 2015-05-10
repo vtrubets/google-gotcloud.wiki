@@ -49,7 +49,7 @@ Check that the new image exists
 
 Excellent, it should appear right at the top of the list.
 
-## Configure a Cluster of `elasticluster-gotcloud-nodes`
+## Configure a Cluster of `elasticluster-gotcloud-node` Machines
 
 I am using the same template I created for testing elasticluster, except spinning up machines with the image we just created. The file is not uploaded to github because it contains some sensitive information.
 
