@@ -53,6 +53,17 @@ Excellent, it should appear right at the top of the list.
 
 I am using the same template I created for testing elasticluster, except spinning up machines with the image we just created. The file is not uploaded to github because it contains some sensitive information.
 
+Start your GotCloud cluster:
+
+    elasticluster start -v gce-gotcloud
+
+### Problem: elasticluster cannot find custom images
+Appears to be improper API use.
+
+Solution: modified elasticluster code to use relative paths when requesting image information.
+
+
+
 Launch The 3 node cluster.
 
 Pull down the example data.
