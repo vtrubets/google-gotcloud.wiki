@@ -57,14 +57,17 @@ Start your GotCloud cluster:
 
     elasticluster start -v gce-gotcloud
 
-### Problem: elasticluster cannot find custom images
-Appears to be improper API use.
+-------------
+### Problem:
+Elasticluster cannot find custom images. Appears to be improper API use.
 
-Solution: modified elasticluster code to use relative paths when requesting image information.
-
-
+### Solution:
+modified elasticluster code to use relative paths when requesting image information.
+-------------
 
 Launch The 3 node cluster.
+
+   
 
 Pull down the example data.
 
@@ -72,3 +75,4 @@ Change the GotCloud configuration to run in cluster mode.
 
 ## Notes:
   * We really need to figure out how the storage across the cluster is working. Is a drive mounted to each node?
+  * Ran into same issue with updated Ansible that mbookman reported. Had to downgrade to 1.7.2
