@@ -65,6 +65,10 @@ Elasticluster cannot find custom images. Appears to be improper API use.
 Modified elasticluster code to use relative paths when requesting image information.
 -------------
 
+Connect to your cluster:
+
+    $ elasticluster ssh gce-gotcloud
+
 Pull down the example data:
 
     $ mkdir -p ~/seqshop
@@ -72,9 +76,16 @@ Pull down the example data:
     $ wget http://www.sph.umich.edu/csg/mktrost/seqshopExampleDec2014.tar.gz
     $ tar xvf seqshopExampleDec2014.tar.gz
 
-Change the GotCloud configuration to run in cluster mode.
+Run the alignment found in [scripts/gotcloud_bootstrap_script.sh](https://github.com/vtrubets/google-gotcloud/blob/master/scripts/gotcloud_bootstrap_script.sh).
 
-    $
+----------
+### Problem:
+    Can't locate LWP/UserAgent.pm in @INC (you may need to install the LWP::UserAgent module) (@INC contains: /etc/perl /usr/local/lib/perl/5.18.2 /usr/local/share/perl/5.18.2 /usr/lib/perl5 /usr/share/perl5 /usr/lib/perl/5.18 /usr/share/perl/5.18 /usr/local/lib/site_perl .) at /home/vasya/gotcloud/scripts/gcphonehome.pl line 21.
+    BEGIN failed--compilation aborted at /home/vasya/gotcloud/scripts/gcphonehome.pl line 21.
+File sizes of 32 FASTQ input files referenced in '/home/trubetsk/seqshop/example/fastq.list' = 0.05 GB
+
+### Solution:
+----------
 
 ## Notes:
   * We really need to figure out how the storage across the cluster is working. Is a drive mounted to each node?
