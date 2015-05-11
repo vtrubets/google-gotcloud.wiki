@@ -117,15 +117,16 @@ Checking the log:
     Batch job '19' completed without setting /home/trubetsk/seqshop/output/Makefiles/jobfiles/GCb_12019~autorm.sh.ok or /home/trubetsk/seqshop/output/Makefiles/jobfiles/GCb_12019~autorm.sh.err - something is wrong
     make: *** [HG00640] Error 99
 
-### Solution:  
-
+### Solution:    
 The script that is executed on nodes does not use bash. You can pass grid engine flags through a config file `sge.options` that is located in the directory you launch from. We add the flag `#$ -S /bin/bash` to this file.
+
 ----------
 
 We can then run the SNP calling from the command stored in [scripts/gotcloud_snpcall_test.sh](https://github.com/vtrubets/google-gotcloud/blob/master/scripts/gotcloud_snpcall_test.sh).
 
 # Success!
 
+We are able to spin up a small cluster with GotCloud installed, and run a small alignment and variant calling experiment.
 
 ## Notes:
   * We really need to figure out how the storage across the cluster is working. Is a drive mounted to each node? (Yes. An NFS mounted drive appears to be distinct from whatever drive mounting the GCE API docs refer to. The `~` directory is mounted to each node)
