@@ -121,10 +121,11 @@ Checking the log:
 The script that is executed on nodes does not use bash. You can pass grid engine flags through a config file `sge.options` that is located in the directory you launch from. We add the flag `#$ -S /bin/bash` to this file.
 ----------
 
-We can then run the SNP calling from the command stored in [scripts/gotcloud_snpcall_test.sh](google-gotcloud/scripts/gotcloud_snpcall_test.sh).
+We can then run the SNP calling from the command stored in [scripts/gotcloud_snpcall_test.sh](https://github.com/vtrubets/google-gotcloud/blob/master/scripts/gotcloud_snpcall_test.sh).
 
+# Success!
 
 
 ## Notes:
-  * We really need to figure out how the storage across the cluster is working. Is a drive mounted to each node? (Yes. An NFS mounted drive appears to be distinct from whatever drive mounting the GCE API docs refer to.)
-  * Ran into same issue with updated Ansible that @mbookman reported. Had to downgrade to 1.7.2
+  * We really need to figure out how the storage across the cluster is working. Is a drive mounted to each node? (Yes. An NFS mounted drive appears to be distinct from whatever drive mounting the GCE API docs refer to. The `~` directory is mounted to each node)
+  * Ran into same issue with PyPI Ansible that @mbookman reported. Had to downgrade to 1.7.2
