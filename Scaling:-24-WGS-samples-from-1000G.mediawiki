@@ -1,0 +1,10 @@
+= Notes: =
+
+== Goals: ==  
+  * Perform full scale alignment and sequencing in 24 deep genomes from the 1000G project.
+  * Determine what metrics are useful for assessing efficiency.
+
+== Challenges: ==
+Getting storage right.
+
+== Workflow ==
