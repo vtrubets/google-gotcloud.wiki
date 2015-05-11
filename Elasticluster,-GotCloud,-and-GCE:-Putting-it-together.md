@@ -118,6 +118,7 @@ Checking the log:
     make: *** [HG00640] Error 99
 
 ### Solution:  
+
 The script that is executed on nodes does not use bash. You can pass grid engine flags through a config file `sge.options` that is located in the directory you launch from. We add the flag `#$ -S /bin/bash` to this file.
 ----------
 
