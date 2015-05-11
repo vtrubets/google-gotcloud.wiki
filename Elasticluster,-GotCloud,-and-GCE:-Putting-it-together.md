@@ -117,7 +117,7 @@ Checking the log:
     Batch job '19' completed without setting /home/trubetsk/seqshop/output/Makefiles/jobfiles/GCb_12019~autorm.sh.ok or /home/trubetsk/seqshop/output/Makefiles/jobfiles/GCb_12019~autorm.sh.err - something is wrong
     make: *** [HG00640] Error 99
 
-### Solution:
+### Solution:  
 The script that is executed on nodes does not use bash. You can pass grid engine flags through a config file `sge.options` that is located in the directory you launch from. We add the flag `#$ -S /bin/bash` to this file.
 ----------
 
