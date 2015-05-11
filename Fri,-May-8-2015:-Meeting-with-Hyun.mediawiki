@@ -1,0 +1,27 @@
+== Sequencing meetings: ==
+* NHLBI/InPSYght meeting tuesday 12-1
+* Google conference call thursday 4-5
+
+== Projects: ==
+* NHLBI 20k genomes at 30x
+** alignment and variant calling
+* Heart, lung and blood traits in underrepresented populations
+** Alignment on FLUX
+** variant calling is still up to us
+* inPSYght 10k genomes at 20x
+** just variant calling (SNPs and indels)
+*GECCO (colorectal cancer)
+
+== Starting up: ==
+=== Feasibility: ===
+: Start with google cloud
+: Start 24 deep genomes from 1000G ~100Gb a piece use BAMs from email with *wgs* in file name gotCloud and Haplotypecaller pipeline
+: Setting up elasticluster to run with GOTCloud
+: Set up the cluster using elasticluster
+: Can you run the GOTCloud or HaplotypeCaller on a single machine?
+: Comparing AWS and Google
+: S3 vs. google cloud storage
+
+Future work:
+Minimizing simultaneous file access in GOTCloud for work with deep genomes
+Google Genomics API and BigTable to implement a new method
