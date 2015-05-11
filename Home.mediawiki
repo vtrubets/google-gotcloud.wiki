@@ -1,6 +1,6 @@
 Testing:  
-: [GotCloud on GCE: Single Machine](https://github.com/vtrubets/google-gotcloud/wiki/Testing-GotCloud-on-GCE:-Single-machine)  
-: [Elasticluster on GCE](https://github.com/vtrubets/google-gotcloud/wiki/Testing-elasticluster-on-GCE)  
-: [Elasticluster and GotCloud together](https://github.com/vtrubets/google-gotcloud/wiki/Elasticluster,-GotCloud,-and-GCE:-Putting-it-together)  
+: [https://github.com/vtrubets/google-gotcloud/wiki/Testing-GotCloud-on-GCE:-Single-machine GotCloud on GCE: Single Machine]  
+: [https://github.com/vtrubets/google-gotcloud/wiki/Testing-elasticluster-on-GCE Elasticluster on GCE]  
+: [https://github.com/vtrubets/google-gotcloud/wiki/Elasticluster,-GotCloud,-and-GCE:-Putting-it-together Elasticluster and GotCloud together]   
 
 Meeting Notes:
