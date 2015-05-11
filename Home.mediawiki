@@ -1,8 +1,8 @@
-== Notes from testing: ==  
+=== Notes from testing: ===  
 : [https://github.com/vtrubets/google-gotcloud/wiki/Testing-GotCloud-on-GCE:-Single-machine GotCloud on GCE: Single Machine]  
 : [https://github.com/vtrubets/google-gotcloud/wiki/Testing-elasticluster-on-GCE Elasticluster on GCE]  
 : [https://github.com/vtrubets/google-gotcloud/wiki/Elasticluster,-GotCloud,-and-GCE:-Putting-it-together Elasticluster and GotCloud together]   
 
-== Notes from meetings with Hyun: ==  
+=== Notes from meetings with Hyun: ===  
 : [https://github.com/vtrubets/google-gotcloud/wiki/Mon,-May-11-2015:-Meeting-with-Hyun Mon. May 11 2015]
 : 
