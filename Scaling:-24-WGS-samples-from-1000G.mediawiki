@@ -7,7 +7,7 @@
 == Creating a Gateway Node ==
 We need the cluster gateway node to have a large disk. Unfortunately, there is no easy way to create a large boot disk automatically. We have to hack it by following these [instructions in the documentation](https://cloud.google.com/compute/docs/disks/persistent-disks#restoresnapshotlargersize). The general idea is to create a VM that you want, make a snapshot, create another VM from than snapshot, and resize the disk.
 
-We will create an 8TB disk for our gateway node in zone `us-central1-a`. We start with creating a snapshot of a simple GotCloud node we created in testing.
+We will create an 8TB disk for our gateway node in zone {{{us-central1-a}}}. We start with creating a snapshot of a simple GotCloud node we created in testing.
 
 Create a new PD from this snapshot:
 
