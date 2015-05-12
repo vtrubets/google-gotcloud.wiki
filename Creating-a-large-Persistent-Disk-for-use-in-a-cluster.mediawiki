@@ -1,0 +1,25 @@
+We are going to try out a new idea. The general idea is as follows: create a large Persistent Disk (PD), launch a cluster, mount disk on gateway, use Ansible to mount disk on compute nodes via NFS.
+
+The following workflow is done in the context of the 24 1000G sample testing.
+
+== Creating a large Persistent Disk ==
+
+Create a new PD from a snapshot (8TB here):
+
+    $ gcloud compute disks create data-thousand-genomes --source-snapshot=gotcloud-gateway --size=8000GB
+
+Launch a minimal cluster:
+
+   $ elasticluster start -v gce-gotcloud
+
+Get the ip of the head node from Ansible:
+
+Attach this to our large disk gateway instance:
+
+    $ gcloud compute instances attach-disk gotcloud-gateway-largedisk --disk=data-thousand-genomes
+
+Connect to gateway:
+
+    $ gcloud compute ssh gotcloud-gateway-largedisk
+
+
