@@ -9,21 +9,9 @@ We need the cluster gateway node to have a large disk. Unfortunately, there is n
 
 We will create an 8TB disk for our gateway node in zone <code>us-central1-a</code>. We start with creating a snapshot of a simple GotCloud node we created in testing.
 
-Create a new PD from this snapshot:
+This turns out to be more complicated than I thought. Root Persistent Disks are capped at 2TB in size. What we will do instead is mount the PD as a <code>/data<\code> directory on the gateway node, and then mount this on the compute nodes with the NFS. I think this warrants its own wiki page.
 
-    $ gcloud compute disks create data-thousand-genomes --source-snapshot=gotcloud-gateway --size=8000GB
 
-Attach this to our large disk gateway instance:
-
-    $ gcloud compute instances attach-disk gotcloud-gateway-largedisk --disk=data-thousand-genomes
-
-Connect to gateway:
-
-    $ gcloud compute ssh gotcloud-gateway-largedisk
-
-Determine the device location of your persistent disk:
-
-    $ ls -l /dev/disk/by-id/google-*
 
 
 
