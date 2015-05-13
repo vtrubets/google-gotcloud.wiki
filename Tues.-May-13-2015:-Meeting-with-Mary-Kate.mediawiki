@@ -1,0 +1,39 @@
+== covered ==
+
+=== GotCloud program design ===
+* Configuration (input and output data locations)
+* Logging (performance)
+* Distributed pipelines (how are these managed?)
+
+
+==== Perl scripts: ====
+* Each one generates a make file
+* Each step of the pipeline creates *.done and *.ok files when completed
+* runcluster.pl sends command to the batch system
+
+=== Parallelization: ===
+* make -j (runs # of processes in parallel set by --num-jobs)
+* can tweak region size (balance) in snp calling
+* alignment is done by sample (make file made for each sample)
+* Each sample lives in its own process on the host machine.
+
+=== Logging: ===
+* umake.snpcall.Makefile.cluster in ${OUTPUT} directory
+* Chris Scheller’s status_checker
+* look at alignment and sample distribution of runtimes
+
+=== Testing: ===
+* Alignment: ideal cluster has # of nodes = (number of regions)*( number of samples)
+* Tweaking number of CPUs per node
+* Tweaking number of nodes in cluster
+* Tweaking size of regions
+* Increasing number of samples
+* save output directory structure
+
+=== Misc ===
+Performance metrics of interest? (how do you identify bottlenecks)  
+
+How would you choose cluster size/machine type?  
+What is a good set of test data for benchmarking?  
+ 
+managing independent clusters  
