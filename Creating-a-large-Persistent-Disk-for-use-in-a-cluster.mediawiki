@@ -1,4 +1,4 @@
-We are going to try out a new idea. The general idea is as follows: create a large Persistent Disk (PD), launch a cluster, mount disk on gateway, use Ansible to mount disk on compute nodes via NFS.
+We are going to try out a new idea. The general idea is as follows: create a large Persistent Disk (PD), launch a cluster, mount disk on gateway, use Ansible to mount disk on compute nodes via NFS. To start with, we will use <code>gcloud</code>. Ultimately, it would be nice to wrap this into a small module that uses the GCE API directly.
 
 The following workflow is done in the context of the 24 1000G sample testing.
 
