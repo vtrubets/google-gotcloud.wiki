@@ -4,12 +4,11 @@
 * Perform full scale alignment and sequencing in 24 deep genomes from the 1000G project.
 * Determine what metrics are useful for assessing efficiency.
 
-== Creating a Gateway Node ==
-We need the cluster gateway node to have a large disk. Unfortunately, there is no easy way to create a large boot disk automatically. We have to hack it by following these [https://cloud.google.com/compute/docs/disks/persistent-disks#restoresnapshotlargersize instructions in the documentation]. The general idea is to create a VM that you want, make a snapshot, create another VM from than snapshot, and resize the disk.
+== Workflow ==
 
-We will create an 8TB disk for our gateway node in zone <code>us-central1-a</code>. We start with creating a snapshot of a simple GotCloud node we created in testing.
+Spin up a minimal cluster. Attach a large Persistent Disk to your head node. Copy your data down. Spin your cluster up to scale size. (see [https://github.com/vtrubets/google-gotcloud/wiki/Creating-a-large-Persistent-Disk-for-use-in-a-cluster notes]).
 
-This turns out to be more complicated than I thought. Root Persistent Disks are capped at 2TB in size. What we will do instead is mount the PD as a <code>/data<\code> directory on the gateway node, and then mount this on the compute nodes with the NFS. I think this warrants its own wiki page.
+
 
 
 
