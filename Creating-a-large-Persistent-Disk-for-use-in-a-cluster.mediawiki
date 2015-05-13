@@ -46,6 +46,8 @@ Mount the <code>data-thousand-genomes</code> disk to <code>/data</code> director
 
 == Mounting across a cluster with NFS ==
 
+I'm following the [https://help.ubuntu.com/14.04/serverguide/network-file-system.html Ubuntu serverguide documentation] on the subject.
+
 Figure out how to mount this over NFS to the <code>/data</code> directory on each compute node. Figure out how to wrap that into an Ansible playbook. Think about how to incorporate this Ansible playbook into the workflow.
 
 
