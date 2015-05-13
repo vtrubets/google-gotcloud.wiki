@@ -1,6 +1,6 @@
-We are going to try out a new idea. The general idea is as follows: create a large Persistent Disk (PD), launch a cluster, mount disk on gateway, use Ansible to mount disk on compute nodes via NFS. To start with, we will use <code>gcloud</code>. Ultimately, it would be nice to wrap this into a small module that uses the GCE API directly.
+We are going to try out a new idea. The general idea is as follows: create a large Persistent Disk (PD), launch a cluster, mount disk on gateway, use Ansible to mount disk on compute nodes via NFS. To start with, we will use <code>gcloud</code> and pull some information that <code>elasticluster</code> stores. Ultimately, it would be nice to code this up a more formally in a module. Maybe extend <code>elasticluster</code> directly, and use the google compute engine API.
 
-The following workflow is done in the context of the 24 1000G sample testing.
+However, we start with the hack-tastic approach. The following workflow is done in the context of the 24 1000G sample testing.
 
 == Creating a large Persistent Disk ==
 
@@ -12,14 +12,41 @@ Launch a minimal cluster:
 
    $ elasticluster start -v gce-gotcloud
 
-Get the ip of the head node from Ansible:
+Get the ip of the gateway from Ansible. Note that this might be a bad place to pull this from (can change, may refer to other running clusters). It is worth figuring out how to do this using Elasticluster or Ansible. Until then:
+
+   $ grep frontend ~/.elasticluster/storage/ansible-inventory.gce-gotcloud
+   >     frontend001 ansible_ssh_host=130.211.121.216 ansible_ssh_user=trubetsk
+   $ gateway_ip=$(grep frontend ~/.elasticluster/storage/ansible-inventory.gce-gotcloud | cut -d ' ' -f 2 | cut -f 2 -d '=')
+
+Get the instance name associated with the gateway image:
+
+    $ gateway_image=$(gcloud compute instances list | grep $gateway_ip - | cut -d ' ' -f 1)
 
 Attach this to our large disk gateway instance:
 
-    $ gcloud compute instances attach-disk gotcloud-gateway-largedisk --disk=data-thousand-genomes
+    $ gcloud compute instances attach-disk ${gateway_image} --disk=data-thousand-genomes
 
 Connect to gateway:
 
-    $ gcloud compute ssh gotcloud-gateway-largedisk
+    $ elasticluster ssh gce-gotcloud
+
+Find the location of the disk:
+
+    $ ls -l /dev/disk/by-id/google-*
+    > lrwxrwxrwx 1 root root  9 May 12 14:51 /dev/disk/by-id/google-persistent-disk-0 -> ../../sda
+    > lrwxrwxrwx 1 root root 10 May 12 14:51 /dev/disk/by-id/google-persistent-disk-0-part1 -> ../../sda1
+    > lrwxrwxrwx 1 root root  9 May 13 14:37 /dev/disk/by-id/google-persistent-disk-1 -> ../../sdb
+
+In this case, we are using the disk mounted to <code>/dev/sdb</code>
+
+Mount the <code>data-thousand-genomes</code> disk to <code>/data</code> directory. The <code>safe_format_and_mount</code> script is nice. Contrary to the name, it will _not_ format a disk if it looks like it has already been formatted:
+
+    $ sudo mkdir /data
+    $ sudo /usr/share/google/safe_format_and_mount -m "mkfs.ext4 -F" /dev/sdb /data
+
+== Mounting across a cluster with NFS ==
+
+Figure out how to mount this over NFS to the <code>/data</code> directory on each compute node. Figure out how to wrap that into an Ansible playbook. Think about how to incorporate this Ansible playbook into the workflow.
+
 
 
