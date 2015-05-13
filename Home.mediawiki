@@ -5,5 +5,6 @@
 : [https://github.com/vtrubets/google-gotcloud/wiki/Scaling:-24-WGS-samples-from-1000G Scaling: 24 WGS samples from 1000G]
 
 === Notes from meetings: ===  
-: [https://github.com/vtrubets/google-gotcloud/wiki/Fri,-May-8-2015:-Meeting-with-Hyun Fri. May 8 2015]
-: [https://github.com/vtrubets/google-gotcloud/wiki/Mon,-May-11-2015:-Meeting-with-Hyun Mon. May 11 2015]
+: [https://github.com/vtrubets/google-gotcloud/wiki/Fri,-May-8-2015:-Meeting-with-Hyun Hyun: Fri. May 8 2015]
+: [https://github.com/vtrubets/google-gotcloud/wiki/Mon,-May-11-2015:-Meeting-with-Hyun Hyun: Mon. May 11 2015]
+: [https://github.com/vtrubets/google-gotcloud/wiki/Tues.-May-13-2015:-Meeting-with-Mary-Kate Tues. May 13 2015: Meeting with Mary Kate]
