@@ -15,7 +15,7 @@ Launch a minimal cluster:
 Get the ip of the gateway from Ansible. Note that this might be a bad place to pull this from (can change, may refer to other running clusters). It is worth figuring out how to do this using Elasticluster or Ansible. Until then:
 
    $ grep frontend ~/.elasticluster/storage/ansible-inventory.gce-gotcloud
-   >     frontend001 ansible_ssh_host=130.211.121.216 ansible_ssh_user=trubetsk
+   frontend001 ansible_ssh_host=130.211.121.216 ansible_ssh_user=trubetsk
    $ gateway_ip=$(grep frontend ~/.elasticluster/storage/ansible-inventory.gce-gotcloud | cut -d ' ' -f 2 | cut -f 2 -d '=')
 
 Get the instance name associated with the gateway image:
@@ -33,9 +33,9 @@ Connect to gateway:
 Find the location of the disk:
 
     $ ls -l /dev/disk/by-id/google-*
-    > lrwxrwxrwx 1 root root  9 May 12 14:51 /dev/disk/by-id/google-persistent-disk-0 -> ../../sda
-    > lrwxrwxrwx 1 root root 10 May 12 14:51 /dev/disk/by-id/google-persistent-disk-0-part1 -> ../../sda1
-    > lrwxrwxrwx 1 root root  9 May 13 14:37 /dev/disk/by-id/google-persistent-disk-1 -> ../../sdb
+    lrwxrwxrwx 1 root root  9 May 12 14:51 /dev/disk/by-id/google-persistent-disk-0 -> ../../sda
+    lrwxrwxrwx 1 root root 10 May 12 14:51 /dev/disk/by-id/google-persistent-disk-0-part1 -> ../../sda1
+    lrwxrwxrwx 1 root root  9 May 13 14:37 /dev/disk/by-id/google-persistent-disk-1 -> ../../sdb
 
 In this case, we are using the disk mounted to <code>/dev/sdb</code>
 
