@@ -6,7 +6,11 @@
 
 == Workflow ==
 
-Spin up a minimal cluster. Attach a large Persistent Disk to your head node. Copy your data down. Spin your cluster up to scale size. (see [https://github.com/vtrubets/google-gotcloud/wiki/Creating-a-large-Persistent-Disk-for-use-in-a-cluster notes]).
+Spin up a minimal cluster.  
+Attach a large Persistent Disk to your head node.  
+Copy your data down.  
+Spin your cluster up to scale size. 
+* see [https://github.com/vtrubets/google-gotcloud/wiki/Creating-a-large-Persistent-Disk-for-use-in-a-cluster notes] for a detailed step through this process).
 
 
 
