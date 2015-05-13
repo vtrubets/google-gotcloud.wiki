@@ -68,7 +68,8 @@ Mount the NFS shared drive:
 
 It works! Its not a great solution. We can't really make this scale. We need to add an Ansible playbook to elasticluster (or atleast use some of elasticluster's ansible machinery).
 
-Figure out how to wrap that into an Ansible playbook. Think about how to incorporate this Ansible playbook into the workflow. This looks like we'll be modifying Elasticluster for this.
+=== Using Ansible ===
+
 
 
 
