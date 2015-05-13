@@ -1,4 +1,4 @@
-== covered ==
+= covered =
 
 === GotCloud program design ===
 * Configuration (input and output data locations)
@@ -35,5 +35,5 @@ Performance metrics of interest? (how do you identify bottlenecks)
 
 How would you choose cluster size/machine type?  
 What is a good set of test data for benchmarking?  
- 
+
 managing independent clusters  
