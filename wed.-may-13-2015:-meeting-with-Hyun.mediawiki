@@ -1,3 +1,4 @@
+= Notes =
 == To cover: ==
 * what to put together for meeting presentation
 * pricing examples
