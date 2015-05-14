@@ -1,0 +1,31 @@
+== To cover: ==
+* what to put together for meeting presentation
+* pricing examples
+* discuss testing setup (what to do with these BAMs)
+* skip the bam2fasta conversion
+* run and profile variant calling
+* what kind of cluster
+* what kind of GotCloud configuration is good for a test?
+* meeting next week with seqshop?
+* would be nice to go over some slides before presenting
+
+== Covered: ==
+=== Presentation: ===
+* Comparing google cloud and amazon (technical specs)
+* 20-30 min presentation (short!)
+
+=== Hangout with google engineers thursday 4:00 to 5:00 pm: ===
+* gstuil cp is slow (~40 MB/sec)
+* mounting a bucket as Persistent Disk
+* logging 
+
+=== Experiments: ===
+* Cost of bam2fastq and got cloud align pipeline (just one sample)
+* Piping a BAM file from a GS bucket directly to samtools
+* Run the bam2fastq pipeline
+* 8GB RAM compute nodes
+* 1/2 CPU compute nodes
+* Monitoring peak measures
+
+=== Misc. ===
+The google price calculator.
