@@ -1,0 +1,25 @@
+= Notes =
+
+== transfer ==
+
+We are transferring all 24 samples from a google cloud storage bucket. The raw BAMs take up 4TB of space.
+
+
+== alignment ==
+
+Note: We did not have perl-doc installed:
+
+    $ sudo apt-get install perl-doc
+
+You can find the GotCloud configuration and alignment script [here].
+
+Running the alignment script:
+
+    $ sh single_sample_aligntment.sh
+
+Command fails with:
+
+    Can't locate LWP/UserAgent.pm in @INC (you may need to install the LWP::UserAgent module) (@INC contains: /etc/perl /usr/local/lib/perl/5.18.2 /usr/local/share/perl/5.18.2 /usr/lib/perl5 /usr/share/perl5 /usr/lib/perl/5.18 /usr/share/perl/5.18 /usr/local/lib/site_perl .) at /home/vasya/gotcloud/scripts/gcphonehome.pl line 21.
+    BEGIN failed--compilation aborted at /home/vasya/gotcloud/scripts/gcphonehome.pl line 21.
+
+== variant calling ==
