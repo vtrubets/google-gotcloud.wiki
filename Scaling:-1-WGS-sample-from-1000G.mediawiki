@@ -2,7 +2,7 @@
 
 == transfer ==
 
-We are transferring all 24 samples from a google cloud storage bucket. The raw BAMs take up 4TB of space.
+We are transferring all 24 samples from a google cloud storage bucket. The raw BAMs take up 4TB of space. The transfer was averaging 48MB/sec. The google guys suggest upping the number of cores and doing the transfer in parallel.
 
 
 == alignment ==
@@ -13,13 +13,27 @@ Note: We did not have perl-doc installed:
 
 You can find the GotCloud configuration and alignment script [here].
 
-Running the alignment script:
+Running the alignment test:
 
-    $ sh single_sample_aligntment.sh
+    $ gotcloud align --test /data/test_1000G_bams/output/
 
 Command fails with:
 
     Can't locate LWP/UserAgent.pm in @INC (you may need to install the LWP::UserAgent module) (@INC contains: /etc/perl /usr/local/lib/perl/5.18.2 /usr/local/share/perl/5.18.2 /usr/lib/perl5 /usr/share/perl5 /usr/lib/perl/5.18 /usr/share/perl/5.18 /usr/local/lib/site_perl .) at /home/vasya/gotcloud/scripts/gcphonehome.pl line 21.
     BEGIN failed--compilation aborted at /home/vasya/gotcloud/scripts/gcphonehome.pl line 21.
+
+Hmmmm, I thought we had installed this when compiling our machine image. Try again:
+
+    curl -L http://cpanmin.us | sudo perl - App::cpanminus
+    sudo cpanm LWP::UserAgent
+
+Everything installs nicely. The test passes. We move on to trying a real alignment:
+
+    $ gotcloud align --conf single_sample_aligntment.conf --outdir /data/test_1000g_bams/output/
+
+This does not work. It looks like we have some NFS issues. We'll unmount our /data directory, and mount it in / 
+
+
+
 
 == variant calling ==
