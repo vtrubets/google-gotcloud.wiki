@@ -1,0 +1,8 @@
+= Notes =
+
+We are using an experimental [https://github.com/GoogleCloudPlatform/gcsfuse FUSE adapter] developed by some engineers at Google. The goal of the test is to mount a bucket and export it through NFS.
+
+== Setting up ==
+
+I'm using a high CPU machine image: 
+
