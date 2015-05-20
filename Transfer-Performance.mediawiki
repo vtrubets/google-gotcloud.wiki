@@ -2,7 +2,7 @@
 
 It looks like Google did some reorganization on its publicly available genetic data. I could not find the BAM file I used originally. Instead, I am downloading a 140.96GB CRAM file. This is high coverage data for the sample HG00096.
 
-
+Check back for results. It looks like we're sustaining ~80 MBytes/sec.
 
 
 
