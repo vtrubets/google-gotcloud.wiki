@@ -4,6 +4,8 @@
 : [https://github.com/vtrubets/google-gotcloud/wiki/Elasticluster,-GotCloud,-and-GCE:-Putting-it-together Elasticluster and GotCloud together]   
 : [https://github.com/vtrubets/google-gotcloud/wiki/Scaling:-24-WGS-samples-from-1000G Scaling: 24 WGS samples from 1000G]
 : [https://github.com/vtrubets/google-gotcloud/wiki/Creating-a-large-Persistent-Disk-for-use-in-a-cluster Creating a large Persistent Disk for use in a cluster]
+: [https://github.com/vtrubets/google-gotcloud/wiki/Transfer-Performance Improving Cloud Storage to Persistent Disk transfer performance]
+: [https://github.com/vtrubets/google-gotcloud/wiki/Mounting-a-Google-Cloud-Storage-bucket-as-a-drive Mounting GC Bucket as a drive]
 
 === Notes from meetings: ===  
 : [https://github.com/vtrubets/google-gotcloud/wiki/Fri,-May-8-2015:-Meeting-with-Hyun Hyun: Fri. May 8 2015]
