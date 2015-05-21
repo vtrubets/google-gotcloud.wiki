@@ -6,3 +6,13 @@ We are using an experimental [https://github.com/GoogleCloudPlatform/gcsfuse FUS
 
 I'm using a high CPU machine type: n1-highcpu-16 (16 vCPU, 14.4 GB memory). Along with the debian-backports image. Following the [https://github.com/googlecloudplatform/gcsfuse/blob/master/docs/installing.md gcsfuse installation instructions].
 
+    $ time gsutil -m cp gs://genomics-public-data/ftp-trace.ncbi.nih.gov/1000genomes/ftp/data/HG00096/high_cov_alignment/HG00096.alt_bwamem_GRCh38DH.20150424.high_coverage.bam.cram ./
+    Copying gs://genomics-public-data/ftp-trace.ncbi.nih.gov/1000genomes/ftp/data/HG00096/high_cov_alignment/HG00096.alt_bwamem_GRCh38DH.20150424.high_coverage.bam.cram...   
+    Downloading ..._bwamem_GRCh38DH.20150424.high_coverage.bam.cram: 140.96 GiB/140.96 GiB    
+
+    real    38m5.261s
+    user    13m35.532s
+    sys     13m36.252s
+
+
+We're looking at a tranfer rate of 290.5 MBytes/sec. Much improved.
