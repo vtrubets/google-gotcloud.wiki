@@ -4,6 +4,10 @@ We are using an experimental [https://github.com/GoogleCloudPlatform/gcsfuse FUS
 
 == Setting up ==
 
-I'm using a high CPU machine type: n1-highcpu-16 (16 vCPU, 14.4 GB memory). Along with the debian-backports image. Following the [https://github.com/googlecloudplatform/gcsfuse/blob/master/docs/installing.md gcsfuse installation instructions].
+I'm using a high CPU machine type: n1-highcpu-16 (16 vCPU, 14.4 GB memory). Along with the debian-backports image. I'm following the [https://github.com/googlecloudplatform/gcsfuse/blob/master/docs/installing.md gcsfuse installation instructions].
+
+== Mount Test ==
+
+I'm following the [https://github.com/GoogleCloudPlatform/gcsfuse/blob/master/docs/mounting.md mounting instructions] from the github repo.
 
    
