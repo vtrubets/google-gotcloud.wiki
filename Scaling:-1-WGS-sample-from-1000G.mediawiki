@@ -48,7 +48,7 @@ We'll unmount our /data directory, and mount it in /mnt/data, and mess with the 
 This works! It looks like the <code>chown<\code> solved all of my permissions issues.
 ---
 
-We can then run our alignment. Check the GotCloud config for options. Most importantly: we are running <code>bwa<\code> with 16 threads.
+We can then run our alignment. Check the GotCloud config for options. Most importantly: we are running <code>bwa</code> with 16 threads.
 
 
 
