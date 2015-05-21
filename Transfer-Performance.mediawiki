@@ -5,7 +5,6 @@ It looks like Google did some reorganization on its publicly available genetic d
     $ time gsutil -m cp gs://genomics-public-data/ftp-trace.ncbi.nih.gov/1000genomes/ftp/data/HG00096/high_cov_alignment/HG00096.alt_bwamem_GRCh38DH.20150424.high_coverage.bam.cram ./
     Copying gs://genomics-public-data/ftp-trace.ncbi.nih.gov/1000genomes/ftp/data/HG00096/high_cov_alignment/HG00096.alt_bwamem_GRCh38DH.20150424.high_coverage.bam.cram...
     Downloading ..._bwamem_GRCh38DH.20150424.high_coverage.bam.cram: 140.96 GiB/140.96 GiB
-    
     real    117m16.912s
     user    15m3.244s
     sys     15m39.432s
