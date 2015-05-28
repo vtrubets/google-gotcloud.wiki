@@ -58,9 +58,12 @@ And restart the nfs server:
 
     $ sudo service nfs-kernel-server restart
 
-Log into the compute node. Create the /data directory in the home folder. Making this directory in the same place lead to some permissions issues that I did not want to sort out now:
+Log into the compute node. Create the /mnt/data/ directory and modify permissions:
 
     $ sudo mkdir /mnt/data
+    $ sudo chown nobody:nogroup /mnt/data/
+    $ sudo chmod 777 /mnt/data/
+    
 
 Mount the NFS shared drive:
 
