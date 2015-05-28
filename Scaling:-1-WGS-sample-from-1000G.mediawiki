@@ -10,7 +10,7 @@ Note: We did not appear to have perl-doc installed:
 
     $ sudo apt-get install perl-doc
 
-You can find the GotCloud configuration file [https://github.com/vtrubets/google-gotcloud/blob/master/config/single_sample_aligntment.gotcloud.conf here] and alignment script [https://github.com/vtrubets/google-gotcloud/blob/master/scripts/single_sample_aligntment.sh here].
+You can find the GotCloud configuration file [https://github.com/vtrubets/google-gotcloud/blob/master/config/single_sample_aligntment.gotcloud.conf here] and alignment script [https://github.com/vtrubets/google-gotcloud/blob/master/scripts/single_sample_aligntment.sh here]. There is a lot of room for improvement.
 
 Running the alignment test:
 
