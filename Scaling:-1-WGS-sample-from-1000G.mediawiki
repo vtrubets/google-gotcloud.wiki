@@ -50,8 +50,9 @@ This works! It looks like the <code>chown</code> solved all of my permissions is
 
 ---
 
-We can then run our alignment. Check the GotCloud config for options. Most importantly: we are running <code>bwa</code> with 16 threads.
-
+We can then run our alignment using the commands [https://github.com/vtrubets/google-gotcloud/blob/master/scripts/single_sample_aligntment.sh here]. Check the GotCloud config for options. Most importantly: we are running <code>bwa</code> with 16 threads.
 
 
 == variant calling ==
+
+Calling with [https://github.com/vtrubets/google-gotcloud/blob/master/scripts/single_sample_variant-calling.sh this command]. Just a single "job" snpcall run. We ran into a bug in which some jobs were not reported as properly completed. I'll be submitting a pull request with a bug fix. 
