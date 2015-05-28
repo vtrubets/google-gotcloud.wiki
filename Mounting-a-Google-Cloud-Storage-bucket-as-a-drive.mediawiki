@@ -10,5 +10,17 @@ I'm using a high CPU machine type: n1-highcpu-16 (16 vCPU, 14.4 GB memory). Alon
 
 I'm following the [https://github.com/GoogleCloudPlatform/gcsfuse/blob/master/docs/mounting.md mounting instructions] from the github repo.
 
+=== Problem ===
 I had to run the gcsfuse command as root. The permissions stuff is not so clear to me. May have missed a section of instructions. Opened an issue around this.
+
+=== Solution ===
+I was not using the correct credentials. I needed to create a Client ID. This solved my issues
+
+== Exporting Mount via NFS ==
+Just give this a try.
+
+
+
+
+
    
