@@ -1,4 +1,5 @@
 === Notes from testing: ===  
+: [https://github.com/vtrubets/google-gotcloud/wiki/Creating-a-debian-based-gotcloud-image Creating a debian-based GotCloud machine image]
 : [https://github.com/vtrubets/google-gotcloud/wiki/Mounting-a-Directory-across-the-Cluster-with-Ansible Mounting a directory across the cluster using Ansible]
 : [https://github.com/vtrubets/google-gotcloud/wiki/Testing-GotCloud-on-GCE:-Single-machine GotCloud on GCE: Single Machine]  
 : [https://github.com/vtrubets/google-gotcloud/wiki/Testing-elasticluster-on-GCE Elasticluster on GCE]  
