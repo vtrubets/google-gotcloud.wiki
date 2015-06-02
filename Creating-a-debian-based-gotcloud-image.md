@@ -15,6 +15,7 @@ Installing libssl0.9.8:
     $ sudo dpkg -i libssl0.9.8_0.9.8o-4squeeze14_amd64.deb
 
 Install from source:
+
     $ git clone https://github.com/statgen/gotcloud.git
     $ cd gotcloud
     $ scripts/check_requirements.sh
