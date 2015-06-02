@@ -27,7 +27,7 @@ Install from source:
 
 The check requirements did not recognize my libssl. It also did not find umake which I could not install.
 
-## Testing ## 
+## Testing  
 Alignment:
 
     $ ~/gotcloud/gotcloud align --test ~/testalign
