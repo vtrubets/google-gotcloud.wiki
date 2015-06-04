@@ -36,8 +36,8 @@ Restart slurmctld daemon on headnode:
 
 Restart slurmd on daemon on clients:
 
-   ssh compute001
-   sudo /etc/init.d/slurm-llnl start
+    ssh compute001
+    sudo /etc/init.d/slurm-llnl start
 
 
 
