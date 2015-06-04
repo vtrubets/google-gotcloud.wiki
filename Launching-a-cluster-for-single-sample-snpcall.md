@@ -6,17 +6,39 @@ Launch cluster:
 
     $ elasticluster start gotcloud
 
-Attach Persistent Disk with BAMs:
-
-    $ gateway_image=$(gcloud compute instances list | grep $gateway_ip - | cut -d ' ' -f 1)
-    $ gcloud compute instances attach-disk ${gateway_image} --disk=data-thousand-genomes
-
-TODO: create an ansible playbook for this (check out http://docs.ansible.com/guide_gce.html)
-
-Export this via NFS:
+Attach Persistent Disk and export this via NFS:
 
     $ ansible-playbook -M library/ -i ~/.elasticluster/storage/ansible-inventory.gotcloud ansible/tasks/nfs_mount_drive_slurm.yml 
 
-Download reference data. (Should put this in gotcloud-base image).
+We have to modify the SLURM configuration in order to use all of the CPUs available on our machine.
+
+Stop SLURM daemon on headnode:
+    
+    sudo /etc/init.d/slurm-llnl stop
+
+Stop SLURM daemon on client:
+
+   ssh compute001
+   sudo /etc/init.d/slurm-llnl stop
+
+Edit the slurm_llnl.conf. Add these lines:
+
+    SelectType=select/cons_res
+    SelectTypeParameters=CR_CPU_Memory
+
+Copy out to node:
+
+    sudo scp /etc/slurm-llnl/slurm.conf compute001:/etc/slurm-llnl/slurm.conf
+
+Restart slurmctld daemon on headnode:
+ 
+    sudo /etc/init.d/slurm-llnl start
+
+Restart slurmd on daemon on clients:
+
+   ssh compute001
+   sudo /etc/init.d/slurm-llnl start
+
+
 
 
